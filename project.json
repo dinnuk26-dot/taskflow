@@ -1,0 +1,24 @@
+{
+  "overview": "A clean, full-featured to-do list app for managing and organizing tasks. Create, edit, complete, and filter tasks with real-time persistence.",
+  "features": [
+    "Create tasks with title and optional description",
+    "Mark tasks complete or incomplete",
+    "Edit and delete tasks",
+    "Filter by status (all, active, completed)",
+    "Search tasks by title or description",
+    "Sort by date or completion status",
+    "Clear all completed tasks",
+    "Task count indicators",
+    "Responsive mobile and desktop layout",
+    "Persistent storage across sessions"
+  ],
+  "category": "productivity",
+  "tags": [
+    "todo",
+    "tasks",
+    "productivity",
+    "list",
+    "organizer"
+  ],
+  "last_updated": "2026-04-24T13:23:45.685Z"
+}

@@ -1,0 +1,21 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type TaskId__679737576 = Nat;
+type Task__431803600 =
+  {
+    completed : Bool;
+    createdAt : Int;
+    description : ?Text;
+    id : TaskId__679737576;
+    title : Text
+  };
+actor {
+  stable counter : {var value : Nat};
+  stable tasks :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Task__431803600]];
+      var elementIndex : Nat__490723111
+    }
+};

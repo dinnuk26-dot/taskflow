@@ -1,0 +1,26 @@
+type UpdateTaskInput = 
+ record {
+   description: opt text;
+   title: text;
+ };
+type TaskId = nat;
+type Task = 
+ record {
+   completed: bool;
+   createdAt: int;
+   description: opt text;
+   id: TaskId;
+   title: text;
+ };
+type CreateTaskInput = 
+ record {
+   description: opt text;
+   title: text;
+ };
+service : {
+  createTask: (input: CreateTaskInput) -> (Task);
+  deleteTask: (id: TaskId) -> (bool);
+  getTasks: () -> (vec Task) query;
+  toggleTask: (id: TaskId) -> (bool);
+  updateTask: (id: TaskId, input: UpdateTaskInput) -> (bool);
+}
